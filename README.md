@@ -1,0 +1,1 @@
+# decentralized-event-management-app
